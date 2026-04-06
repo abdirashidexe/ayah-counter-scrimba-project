@@ -1,0 +1,17 @@
+{
+  "name": "ayah-repeat-counter-scrimba",
+  "version": "1.0.0",
+  "description": "Install the dependencies and run the project ``` npm install npm start ```",
+  "main": "index.js",
+  "homepage": "https://abdirashidexe.github.io/ayah-counter-scrimba-project",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "gh-pages -d ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
