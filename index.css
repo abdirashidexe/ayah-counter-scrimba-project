@@ -1,0 +1,96 @@
+body {
+    background-image: url("somalia-beach.jpg");
+    background-size: cover;
+    font-family: Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    font-style:italic;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background: #fcfcfc;
+    padding: 5px;
+    margin-left: 30px;
+    margin-right: 30px;
+    border-radius: 10px;
+    box-shadow: 0 1px 5px 0 rgba(0,0,0,0.3);
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    background: #fcfcfc;
+    padding: 5px;
+    margin-left: 150px;
+    margin-right: 150px;
+    border-radius: 10px;
+    box-shadow: 0 1px 5px 0 rgba(0,0,0,0.3);
+}
+
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 150px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn {
+    background: #619901;
+    color: #f1f1f1;
+    box-shadow: 0 1px 5px 0 rgba(0,0,0,0.3);
+}
+
+#increment-btn:hover {
+    background: #619109;
+    transform: scale(1.05);
+    transition: all ease-in-out 0.03s;
+    cursor: pointer;
+}
+
+#save-btn {
+    background: #121212;
+    box-shadow: 0 1px 5px 0 rgba(0,0,0,0.3);
+}
+
+#save-btn:hover {
+    background: black;
+    transform: scale(1.05);
+    transition: all ease-in-out 0.03s;
+    cursor: pointer;
+}
+
+.main {
+    max-width: 400px;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+}
+
+#save-el {
+        background: #fcfcfc;
+    padding: 5px;
+    margin-left: 30px;
+    margin-right: 30px;
+    border-radius: 10px;
+    box-shadow: 0 1px 5px 0 rgba(0,0,0,0.3);
+}
+
+.btns {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 15pt;
+}
